@@ -1,0 +1,1 @@
+Betriebswirtschaftliche Attribute der Klassen Folgt am  30.11 abends
