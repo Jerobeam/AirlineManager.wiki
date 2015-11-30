@@ -1,1 +1,1 @@
-Hier wird das Spielkonzept eingetragen (Ich habe es auf Papier und muss es nur noch digitalisieren [-> folgt am 30.12 abends])
+Hier wird das Spielkonzept eingetragen (Ich habe es auf Papier und muss es nur noch digitalisieren [-> folgt am 30.11 abends])
