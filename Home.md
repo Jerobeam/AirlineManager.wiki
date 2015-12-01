@@ -1,6 +1,7 @@
 ![Logo](http://i.imgur.com/Fxw07da.png)
 ***
 
+**Wilkommen zur WikiPage des AirlineManagers!**
 
 ## Mockup zur Benutzeroberfläche
 
