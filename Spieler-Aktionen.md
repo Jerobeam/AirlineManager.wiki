@@ -1,5 +1,3 @@
-![Logo](http://i.imgur.com/Fxw07da.png)
-***
 ### Verbesserungen
 * **Flugzeug**
    * Winglets (Verbessern den Treibstoffverbrauch eines Flugzeuges)
