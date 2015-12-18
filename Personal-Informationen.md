@@ -6,7 +6,7 @@
 
 **3) Bodencrew**(Schalter, Reservierung, Boarding)[=> mehr Personal in diesem Bereich verringt Wartezeiten für Passagiere also erhöht es das Image und den Komfort
 
-**4) Wartung**(Instandhaltung der Flugzeuge)[=> verringert Zwischenfälle, welche Image schaden können, wie z.B kaputtes Klo usw.]
+**4) Wartung**(Instandhaltung der Flugzeuge)[=> verringert Zwischenfälle, welche dem Image schaden können, wie z.B kaputtes Klo usw.]
 
 **5) Kundenservice und Catering**[=> erhöht Image]
 
