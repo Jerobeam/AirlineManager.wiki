@@ -10,4 +10,4 @@
 
 **5) Kundenservice und Catering**[=> erhöht Image]
 
-**6) Sonstiges Personal**(Anwälte, Buchhalter, PR, ...) [=> sonstige Personalkosten die aufgebraucht werden müssen und nicht variabel sind sondern seid Spielbeginn einfach anfallen(um das Ganze zu vereinfachen)]
+**6) Sonstiges Personal**(Anwälte, Buchhalter, PR, ...) [=> sonstige Personalkosten die aufgewendet werden müssen und nicht variabel sind, sondern seid Spielbeginn direkt anfallen(um das Ganze zu vereinfachen)]
