@@ -14,6 +14,8 @@
 * Flugreichweite
 * Kaufpreis
 * Komfort (Die Anzahl der Sitzplätze, welche Sitze und welcher Service an Board angeboten wird, haben Einfluss auf dern Service)
+* Anzahl Piloten
+* Anzahl Flugbegleiter
 
 ### Route
 * Kapazität(Maximales Passagierpotential auf der Route)
